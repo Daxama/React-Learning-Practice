@@ -5,7 +5,7 @@ This is a React based project meant to practice and learn React by displaying a 
 ## Technologies Used
 
 - React
-- JavaScript (ES6+)
+- Typescript
 - Vite
 - HTML
 - CSS
