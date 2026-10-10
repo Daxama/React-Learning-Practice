@@ -1,6 +1,6 @@
 # React Learning Practice
 
-This is a React based project meant to practice and learn React by displaying a list of names, highlighting titles, and funcioning button.
+This is a React based project meant to practice and learn React by displaying a list of names, highlighting titles, and creating a functioning button.
 
 ## Technologies Used
 
